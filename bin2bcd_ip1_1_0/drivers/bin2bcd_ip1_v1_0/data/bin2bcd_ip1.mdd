@@ -1,0 +1,10 @@
+
+
+OPTION psf_version = 2.1;
+
+BEGIN DRIVER bin2bcd_ip1
+	OPTION supported_peripherals = (bin2bcd_ip1);
+	OPTION copyfiles = all;
+	OPTION VERSION = 1.0;
+	OPTION NAME = bin2bcd_ip1;
+END DRIVER
