@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/phand/Downloads/bin2bdc_ip1/bin2bdc_ip1.srcs/sources_1/new/bin2bcd.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'bin2bcd'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/phand/Downloads/bin2bdc_ip1/bin2bdc_ip1.srcs/sim_1/new/tb_bin2bcd.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_bin2bcd'

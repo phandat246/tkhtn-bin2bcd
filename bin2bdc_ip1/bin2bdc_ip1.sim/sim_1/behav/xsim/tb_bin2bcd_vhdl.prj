@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../bin2bdc_ip1.srcs/sources_1/new/bin2bcd.vhd" \
+"../../../../bin2bdc_ip1.srcs/sim_1/new/tb_bin2bcd.vhd" \
+
+# Do not sort compile order
+nosort
