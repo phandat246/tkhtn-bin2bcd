@@ -2,14 +2,14 @@
 #include "xil_io.h"
 #include "xil_printf.h"
 
-/* Kiem tra lai ten macro trong xparameters.h neu bao loi "undeclared" */
+
 #define BCD_BASE    XPAR_BIN2BCD_IP1_0_S00_AXI_BASEADDR
 #define REG_BIN     0x00
 #define REG_STATUS  0x04
 #define REG_BCD_LO  0x08
 #define REG_BCD_HI  0x0C
 
-/* Ghi so vao IP, cho DONE, doc 10 chu so vao chuoi s (11 byte) */
+
 static int bin2bcd(u32 x, char *s)
 {
     u32 lo, hi, timeout = 100000;
