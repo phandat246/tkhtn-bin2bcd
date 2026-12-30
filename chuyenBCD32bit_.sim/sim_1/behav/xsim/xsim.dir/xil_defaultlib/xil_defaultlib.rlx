@@ -1,0 +1,23 @@
+0.7
+2020.2
+Oct 14 2022
+05:20:55
+C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/ip/design1_axi_uartlite_0_0/sim/design1_axi_uartlite_0_0.vhd,1798617323,vhdl,,,,design1_axi_uartlite_0_0,,,,,,,,
+C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/ip/design1_bin2bcd_ip1_0_1/sim/design1_bin2bcd_ip1_0_1.vhd,1798618130,vhdl,,,,design1_bin2bcd_ip1_0_1,,,,,,,,
+C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/ip/design1_clk_wiz_1_0/design1_clk_wiz_1_0.v,1798617321,verilog,,C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/ip/design1_xbar_0/sim/design1_xbar_0.v,,design1_clk_wiz_1_0,,,../../../../chuyenBCD32bit_.gen/sources_1/bd/design1/ipshared/7698;../../../../chuyenBCD32bit_.gen/sources_1/bd/design1/ipshared/ec67/hdl,,,,,
+C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/ip/design1_clk_wiz_1_0/design1_clk_wiz_1_0_clk_wiz.v,1798617321,verilog,,C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/ip/design1_clk_wiz_1_0/design1_clk_wiz_1_0.v,,design1_clk_wiz_1_0_clk_wiz,,,../../../../chuyenBCD32bit_.gen/sources_1/bd/design1/ipshared/7698;../../../../chuyenBCD32bit_.gen/sources_1/bd/design1/ipshared/ec67/hdl,,,,,
+C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/ip/design1_dlmb_bram_if_cntlr_0/sim/design1_dlmb_bram_if_cntlr_0.vhd,1798617320,vhdl,,,,design1_dlmb_bram_if_cntlr_0,,,,,,,,
+C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/ip/design1_dlmb_v10_0/sim/design1_dlmb_v10_0.vhd,1798617319,vhdl,,,,design1_dlmb_v10_0,,,,,,,,
+C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/ip/design1_ilmb_bram_if_cntlr_0/sim/design1_ilmb_bram_if_cntlr_0.vhd,1798617320,vhdl,,,,design1_ilmb_bram_if_cntlr_0,,,,,,,,
+C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/ip/design1_ilmb_v10_0/sim/design1_ilmb_v10_0.vhd,1798617319,vhdl,,,,design1_ilmb_v10_0,,,,,,,,
+C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/ip/design1_lmb_bram_0/sim/design1_lmb_bram_0.v,1798617320,verilog,,C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/ip/design1_clk_wiz_1_0/design1_clk_wiz_1_0_clk_wiz.v,,design1_lmb_bram_0,,,../../../../chuyenBCD32bit_.gen/sources_1/bd/design1/ipshared/7698;../../../../chuyenBCD32bit_.gen/sources_1/bd/design1/ipshared/ec67/hdl,,,,,
+C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/ip/design1_mdm_1_0/sim/design1_mdm_1_0.vhd,1798617320,vhdl,,,,design1_mdm_1_0,,,,,,,,
+C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/ip/design1_microblaze_0_0/sim/design1_microblaze_0_0.vhd,1798617319,vhdl,,,,design1_microblaze_0_0,,,,,,,,
+C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/ip/design1_rst_clk_wiz_1_100M_0/sim/design1_rst_clk_wiz_1_100M_0.vhd,1798617322,vhdl,,,,design1_rst_clk_wiz_1_100m_0,,,,,,,,
+C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/ip/design1_xbar_0/sim/design1_xbar_0.v,1798617322,verilog,,,,design1_xbar_0,,,../../../../chuyenBCD32bit_.gen/sources_1/bd/design1/ipshared/7698;../../../../chuyenBCD32bit_.gen/sources_1/bd/design1/ipshared/ec67/hdl,,,,,
+C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/ipshared/f8ab/hdl/bin2bcd_ip1_v1_0.vhd,1798618130,vhdl,,,,bin2bcd_ip1_v1_0,,,,,,,,
+C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/ipshared/f8ab/hdl/bin2bcd_ip1_v1_0_S00_AXI.vhd,1798618184,vhdl,,,,bin2bcd_ip1_v1_0_s00_axi,,,,,,,,
+C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/ipshared/f8ab/src/bin2bcd.vhd,1798618130,vhdl,C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/ipshared/f8ab/hdl/bin2bcd_ip1_v1_0_S00_AXI.vhd,,,bin2bcd,,,,,,,,
+C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.ip_user_files/bd/design1/sim/design1.vhd,1798618129,vhdl,,,,design1;design1_microblaze_0_axi_periph_0;m00_couplers_imp_1q7nsez;m01_couplers_imp_sr1788;m02_couplers_imp_efldgc;microblaze_0_local_memory_imp_inj5mj;s00_couplers_imp_sl47bb,,,,,,,,
+C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.sim/sim_1/behav/xsim/glbl.v,1665704903,verilog,,,,glbl,,,,,,,,
+C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.srcs/sources_1/imports/design1_wrapper.vhd,1798225754,vhdl,,,,design1_wrapper,,,,,,,,

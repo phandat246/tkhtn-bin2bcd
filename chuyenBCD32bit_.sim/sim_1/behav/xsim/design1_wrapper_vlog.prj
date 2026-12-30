@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../chuyenBCD32bit_.gen/sources_1/bd/design1/ipshared/7698" --include "../../../../chuyenBCD32bit_.gen/sources_1/bd/design1/ipshared/ec67/hdl" \
+"../../../../chuyenBCD32bit_.ip_user_files/bd/design1/ip/design1_lmb_bram_0/sim/design1_lmb_bram_0.v" \
+"../../../../chuyenBCD32bit_.ip_user_files/bd/design1/ip/design1_clk_wiz_1_0/design1_clk_wiz_1_0_clk_wiz.v" \
+"../../../../chuyenBCD32bit_.ip_user_files/bd/design1/ip/design1_clk_wiz_1_0/design1_clk_wiz_1_0.v" \
+"../../../../chuyenBCD32bit_.ip_user_files/bd/design1/ip/design1_xbar_0/sim/design1_xbar_0.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
