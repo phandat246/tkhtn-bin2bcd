@@ -1,0 +1,352 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Wed Dec 30 15:11:11 2026
+# Process ID: 7180
+# Current directory: C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1
+# Command line: vivado.exe -log design1_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design1_wrapper.tcl
+# Log file: C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/design1_wrapper.vds
+# Journal file: C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1\vivado.jou
+# Running On: WINDOWS-ISC09GL, OS: Windows, CPU Frequency: 2712 MHz, CPU Physical cores: 4, Host memory: 34200 MB
+#-----------------------------------------------------------
+source design1_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1001.051 ; gain = 117.652
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/phand/Downloads/ip_repo/bin2bcd_ip1_1_0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Vivado/2022.2/data/ip'.
+Command: read_checkpoint -auto_incremental -incremental C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top design1_wrapper -part xc7a35ticsg324-1L
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Device 21-403] Loading part xc7a35ticsg324-1L
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 9628
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [D:/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1855.598 ; gain = 406.430
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'design1_wrapper' [C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.srcs/sources_1/imports/design1_wrapper.vhd:23]
+INFO: [Synth 8-3491] module 'design1' declared at 'c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:1664' bound to instance 'design1_i' of component 'design1' [C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.srcs/sources_1/imports/design1_wrapper.vhd:33]
+INFO: [Synth 8-638] synthesizing module 'design1' [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:1677]
+INFO: [Synth 8-3491] module 'design1_axi_uartlite_0_0' declared at 'C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_axi_uartlite_0_0_stub.vhdl:5' bound to instance 'axi_uartlite_0' of component 'design1_axi_uartlite_0_0' [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:1946]
+INFO: [Synth 8-638] synthesizing module 'design1_axi_uartlite_0_0' [C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_axi_uartlite_0_0_stub.vhdl:33]
+INFO: [Synth 8-3491] module 'design1_bin2bcd_ip1_0_1' declared at 'C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_bin2bcd_ip1_0_1_stub.vhdl:5' bound to instance 'bin2bcd_ip1_0' of component 'design1_bin2bcd_ip1_0_1' [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:1971]
+INFO: [Synth 8-638] synthesizing module 'design1_bin2bcd_ip1_0_1' [C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_bin2bcd_ip1_0_1_stub.vhdl:32]
+INFO: [Synth 8-3491] module 'design1_clk_wiz_1_0' declared at 'C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_clk_wiz_1_0_stub.vhdl:5' bound to instance 'clk_wiz_1' of component 'design1_clk_wiz_1_0' [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:1995]
+INFO: [Synth 8-638] synthesizing module 'design1_clk_wiz_1_0' [C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_clk_wiz_1_0_stub.vhdl:15]
+INFO: [Synth 8-3491] module 'design1_mdm_1_0' declared at 'C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_mdm_1_0_stub.vhdl:5' bound to instance 'mdm_1' of component 'design1_mdm_1_0' [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:2002]
+INFO: [Synth 8-638] synthesizing module 'design1_mdm_1_0' [C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_mdm_1_0_stub.vhdl:21]
+INFO: [Synth 8-3491] module 'design1_microblaze_0_0' declared at 'C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_microblaze_0_0_stub.vhdl:5' bound to instance 'microblaze_0' of component 'design1_microblaze_0_0' [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:2015]
+INFO: [Synth 8-638] synthesizing module 'design1_microblaze_0_0' [C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_microblaze_0_0_stub.vhdl:63]
+INFO: [Synth 8-638] synthesizing module 'design1_microblaze_0_axi_periph_0' [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:1095]
+INFO: [Synth 8-638] synthesizing module 'm00_couplers_imp_1Q7NSEZ' [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:61]
+INFO: [Synth 8-256] done synthesizing module 'm00_couplers_imp_1Q7NSEZ' (0#1) [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:61]
+INFO: [Synth 8-638] synthesizing module 'm01_couplers_imp_SR1788' [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:172]
+INFO: [Synth 8-256] done synthesizing module 'm01_couplers_imp_SR1788' (0#1) [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:172]
+INFO: [Synth 8-638] synthesizing module 'm02_couplers_imp_EFLDGC' [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:279]
+INFO: [Synth 8-256] done synthesizing module 'm02_couplers_imp_EFLDGC' (0#1) [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:279]
+INFO: [Synth 8-638] synthesizing module 's00_couplers_imp_SL47BB' [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:942]
+INFO: [Synth 8-256] done synthesizing module 's00_couplers_imp_SL47BB' (0#1) [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:942]
+INFO: [Synth 8-3491] module 'design1_xbar_0' declared at 'C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_xbar_0_stub.vhdl:5' bound to instance 'xbar' of component 'design1_xbar_0' [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:1545]
+INFO: [Synth 8-638] synthesizing module 'design1_xbar_0' [C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_xbar_0_stub.vhdl:51]
+INFO: [Synth 8-256] done synthesizing module 'design1_microblaze_0_axi_periph_0' (0#1) [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:1095]
+INFO: [Synth 8-638] synthesizing module 'microblaze_0_local_memory_imp_INJ5MJ' [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:363]
+INFO: [Synth 8-3491] module 'design1_dlmb_bram_if_cntlr_0' declared at 'C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_dlmb_bram_if_cntlr_0_stub.vhdl:5' bound to instance 'dlmb_bram_if_cntlr' of component 'design1_dlmb_bram_if_cntlr_0' [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:577]
+INFO: [Synth 8-638] synthesizing module 'design1_dlmb_bram_if_cntlr_0' [C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_dlmb_bram_if_cntlr_0_stub.vhdl:31]
+INFO: [Synth 8-3491] module 'design1_dlmb_v10_0' declared at 'C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_dlmb_v10_0_stub.vhdl:5' bound to instance 'dlmb_v10' of component 'design1_dlmb_v10_0' [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:631]
+INFO: [Synth 8-638] synthesizing module 'design1_dlmb_v10_0' [C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_dlmb_v10_0_stub.vhdl:36]
+INFO: [Synth 8-3491] module 'design1_ilmb_bram_if_cntlr_0' declared at 'C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_ilmb_bram_if_cntlr_0_stub.vhdl:5' bound to instance 'ilmb_bram_if_cntlr' of component 'design1_ilmb_bram_if_cntlr_0' [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:659]
+INFO: [Synth 8-638] synthesizing module 'design1_ilmb_bram_if_cntlr_0' [C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_ilmb_bram_if_cntlr_0_stub.vhdl:31]
+INFO: [Synth 8-3491] module 'design1_ilmb_v10_0' declared at 'C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_ilmb_v10_0_stub.vhdl:5' bound to instance 'ilmb_v10' of component 'design1_ilmb_v10_0' [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:713]
+INFO: [Synth 8-638] synthesizing module 'design1_ilmb_v10_0' [C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_ilmb_v10_0_stub.vhdl:36]
+INFO: [Synth 8-3491] module 'design1_lmb_bram_0' declared at 'C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_lmb_bram_0_stub.vhdl:5' bound to instance 'lmb_bram' of component 'design1_lmb_bram_0' [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:741]
+INFO: [Synth 8-638] synthesizing module 'design1_lmb_bram_0' [C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_lmb_bram_0_stub.vhdl:27]
+INFO: [Synth 8-256] done synthesizing module 'microblaze_0_local_memory_imp_INJ5MJ' (0#1) [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:363]
+INFO: [Synth 8-3491] module 'design1_rst_clk_wiz_1_100M_0' declared at 'C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_rst_clk_wiz_1_100M_0_stub.vhdl:5' bound to instance 'rst_clk_wiz_1_100M' of component 'design1_rst_clk_wiz_1_100M_0' [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:2181]
+INFO: [Synth 8-638] synthesizing module 'design1_rst_clk_wiz_1_100M_0' [C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/.Xil/Vivado-7180-WINDOWS-ISC09GL/realtime/design1_rst_clk_wiz_1_100M_0_stub.vhdl:21]
+INFO: [Synth 8-256] done synthesizing module 'design1' (0#1) [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/synth/design1.vhd:1677]
+INFO: [Synth 8-256] done synthesizing module 'design1_wrapper' (0#1) [C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.srcs/sources_1/imports/design1_wrapper.vhd:23]
+WARNING: [Synth 8-7129] Port M_ACLK in module s00_couplers_imp_SL47BB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module s00_couplers_imp_SL47BB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module s00_couplers_imp_SL47BB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module s00_couplers_imp_SL47BB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m02_couplers_imp_EFLDGC is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m02_couplers_imp_EFLDGC is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m02_couplers_imp_EFLDGC is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m02_couplers_imp_EFLDGC is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m01_couplers_imp_SR1788 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m01_couplers_imp_SR1788 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m01_couplers_imp_SR1788 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m01_couplers_imp_SR1788 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m00_couplers_imp_1Q7NSEZ is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m00_couplers_imp_1Q7NSEZ is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m00_couplers_imp_1Q7NSEZ is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m00_couplers_imp_1Q7NSEZ is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ACLK in module design1_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module design1_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ACLK in module design1_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ARESETN in module design1_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ACLK in module design1_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ARESETN in module design1_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module design1_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module design1_microblaze_0_axi_periph_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1954.398 ; gain = 505.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1954.398 ; gain = 505.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1954.398 ; gain = 505.230
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.037 . Memory (MB): peak = 1954.398 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_microblaze_0_0/design1_microblaze_0_0/design1_microblaze_0_0_in_context.xdc] for cell 'design1_i/microblaze_0'
+Finished Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_microblaze_0_0/design1_microblaze_0_0/design1_microblaze_0_0_in_context.xdc] for cell 'design1_i/microblaze_0'
+Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_dlmb_v10_0/design1_dlmb_v10_0/design1_ilmb_v10_0_in_context.xdc] for cell 'design1_i/microblaze_0_local_memory/dlmb_v10'
+Finished Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_dlmb_v10_0/design1_dlmb_v10_0/design1_ilmb_v10_0_in_context.xdc] for cell 'design1_i/microblaze_0_local_memory/dlmb_v10'
+Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_ilmb_v10_0/design1_ilmb_v10_0/design1_ilmb_v10_0_in_context.xdc] for cell 'design1_i/microblaze_0_local_memory/ilmb_v10'
+Finished Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_ilmb_v10_0/design1_ilmb_v10_0/design1_ilmb_v10_0_in_context.xdc] for cell 'design1_i/microblaze_0_local_memory/ilmb_v10'
+Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_dlmb_bram_if_cntlr_0/design1_dlmb_bram_if_cntlr_0/design1_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'design1_i/microblaze_0_local_memory/dlmb_bram_if_cntlr'
+Finished Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_dlmb_bram_if_cntlr_0/design1_dlmb_bram_if_cntlr_0/design1_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'design1_i/microblaze_0_local_memory/dlmb_bram_if_cntlr'
+Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_ilmb_bram_if_cntlr_0/design1_ilmb_bram_if_cntlr_0/design1_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'design1_i/microblaze_0_local_memory/ilmb_bram_if_cntlr'
+Finished Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_ilmb_bram_if_cntlr_0/design1_ilmb_bram_if_cntlr_0/design1_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'design1_i/microblaze_0_local_memory/ilmb_bram_if_cntlr'
+Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_lmb_bram_0/design1_lmb_bram_0/design1_lmb_bram_0_in_context.xdc] for cell 'design1_i/microblaze_0_local_memory/lmb_bram'
+Finished Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_lmb_bram_0/design1_lmb_bram_0/design1_lmb_bram_0_in_context.xdc] for cell 'design1_i/microblaze_0_local_memory/lmb_bram'
+Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_mdm_1_0/design1_mdm_1_0/design1_mdm_1_0_in_context.xdc] for cell 'design1_i/mdm_1'
+Finished Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_mdm_1_0/design1_mdm_1_0/design1_mdm_1_0_in_context.xdc] for cell 'design1_i/mdm_1'
+Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_clk_wiz_1_0/design1_clk_wiz_1_0/design1_clk_wiz_1_0_in_context.xdc] for cell 'design1_i/clk_wiz_1'
+Finished Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_clk_wiz_1_0/design1_clk_wiz_1_0/design1_clk_wiz_1_0_in_context.xdc] for cell 'design1_i/clk_wiz_1'
+Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_rst_clk_wiz_1_100M_0/design1_rst_clk_wiz_1_100M_0/design1_rst_clk_wiz_1_100M_0_in_context.xdc] for cell 'design1_i/rst_clk_wiz_1_100M'
+Finished Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_rst_clk_wiz_1_100M_0/design1_rst_clk_wiz_1_100M_0/design1_rst_clk_wiz_1_100M_0_in_context.xdc] for cell 'design1_i/rst_clk_wiz_1_100M'
+Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_xbar_0/design1_xbar_0/design1_xbar_0_in_context.xdc] for cell 'design1_i/microblaze_0_axi_periph/xbar'
+Finished Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_xbar_0/design1_xbar_0/design1_xbar_0_in_context.xdc] for cell 'design1_i/microblaze_0_axi_periph/xbar'
+Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_axi_uartlite_0_0/design1_axi_uartlite_0_0/design1_axi_uartlite_0_0_in_context.xdc] for cell 'design1_i/axi_uartlite_0'
+Finished Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_axi_uartlite_0_0/design1_axi_uartlite_0_0/design1_axi_uartlite_0_0_in_context.xdc] for cell 'design1_i/axi_uartlite_0'
+Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_bin2bcd_ip1_0_1/design1_bin2bcd_ip1_0_1/design1_bin2bcd_ip1_0_1_in_context.xdc] for cell 'design1_i/bin2bcd_ip1_0'
+Finished Parsing XDC File [c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_bin2bcd_ip1_0_1/design1_bin2bcd_ip1_0_1/design1_bin2bcd_ip1_0_1_in_context.xdc] for cell 'design1_i/bin2bcd_ip1_0'
+Parsing XDC File [C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.srcs/constrs_1/new/arty.xdc]
+Finished Parsing XDC File [C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.srcs/constrs_1/new/arty.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.srcs/constrs_1/new/arty.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/design1_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/design1_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1957.363 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1957.363 ; gain = 0.000
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'design1_i/microblaze_0_local_memory/lmb_bram' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [D:/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1958.938 ; gain = 509.770
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35ticsg324-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1958.938 ; gain = 509.770
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property IO_BUFFER_TYPE = NONE for sys_clock. (constraint file  c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_clk_wiz_1_0/design1_clk_wiz_1_0/design1_clk_wiz_1_0_in_context.xdc, line 3).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for sys_clock. (constraint file  c:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.gen/sources_1/bd/design1/ip/design1_clk_wiz_1_0/design1_clk_wiz_1_0/design1_clk_wiz_1_0_in_context.xdc, line 4).
+Applied set_property KEEP_HIERARCHY = SOFT for design1_i. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design1_i/microblaze_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design1_i/microblaze_0_local_memory/dlmb_v10. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design1_i/microblaze_0_local_memory/ilmb_v10. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design1_i/microblaze_0_local_memory/dlmb_bram_if_cntlr. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design1_i/microblaze_0_local_memory/ilmb_bram_if_cntlr. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design1_i/microblaze_0_local_memory/lmb_bram. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design1_i/mdm_1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design1_i/clk_wiz_1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design1_i/rst_clk_wiz_1_100M. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design1_i/microblaze_0_axi_periph/xbar. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design1_i/microblaze_0_axi_periph. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design1_i/axi_uartlite_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design1_i/bin2bcd_ip1_0. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1958.938 ; gain = 509.770
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1958.938 ; gain = 509.770
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port M00_ACLK in module design1_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module design1_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ACLK in module design1_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ARESETN in module design1_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ACLK in module design1_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ARESETN in module design1_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module design1_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module design1_microblaze_0_axi_periph_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 1958.938 ; gain = 509.770
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:30 ; elapsed = 00:00:31 . Memory (MB): peak = 1958.938 ; gain = 509.770
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:30 ; elapsed = 00:00:31 . Memory (MB): peak = 1958.938 ; gain = 509.770
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:30 ; elapsed = 00:00:31 . Memory (MB): peak = 1961.172 ; gain = 512.004
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:36 ; elapsed = 00:00:37 . Memory (MB): peak = 1966.828 ; gain = 517.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:36 ; elapsed = 00:00:37 . Memory (MB): peak = 1966.828 ; gain = 517.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:36 ; elapsed = 00:00:37 . Memory (MB): peak = 1966.828 ; gain = 517.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:36 ; elapsed = 00:00:37 . Memory (MB): peak = 1966.828 ; gain = 517.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:36 ; elapsed = 00:00:37 . Memory (MB): peak = 1966.828 ; gain = 517.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:36 ; elapsed = 00:00:37 . Memory (MB): peak = 1966.828 ; gain = 517.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+-----------------------------+----------+
+|      |BlackBox name                |Instances |
++------+-----------------------------+----------+
+|1     |design1_xbar_0               |         1|
+|2     |design1_axi_uartlite_0_0     |         1|
+|3     |design1_bin2bcd_ip1_0_1      |         1|
+|4     |design1_clk_wiz_1_0          |         1|
+|5     |design1_mdm_1_0              |         1|
+|6     |design1_microblaze_0_0       |         1|
+|7     |design1_rst_clk_wiz_1_100M_0 |         1|
+|8     |design1_dlmb_bram_if_cntlr_0 |         1|
+|9     |design1_dlmb_v10_0           |         1|
+|10    |design1_ilmb_bram_if_cntlr_0 |         1|
+|11    |design1_ilmb_v10_0           |         1|
+|12    |design1_lmb_bram_0           |         1|
++------+-----------------------------+----------+
+
+Report Cell Usage: 
++------+----------------------------------+------+
+|      |Cell                              |Count |
++------+----------------------------------+------+
+|1     |design1_axi_uartlite_0_0_bbox     |     1|
+|2     |design1_bin2bcd_ip1_0_1_bbox      |     1|
+|3     |design1_clk_wiz_1_0_bbox          |     1|
+|4     |design1_dlmb_bram_if_cntlr_0_bbox |     1|
+|5     |design1_dlmb_v10_0_bbox           |     1|
+|6     |design1_ilmb_bram_if_cntlr_0_bbox |     1|
+|7     |design1_ilmb_v10_0_bbox           |     1|
+|8     |design1_lmb_bram_0_bbox           |     1|
+|9     |design1_mdm_1_0_bbox              |     1|
+|10    |design1_microblaze_0_0_bbox       |     1|
+|11    |design1_rst_clk_wiz_1_100M_0_bbox |     1|
+|12    |design1_xbar_0_bbox               |     1|
+|13    |IBUF                              |     2|
+|14    |OBUF                              |     1|
++------+----------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:36 ; elapsed = 00:00:37 . Memory (MB): peak = 1966.828 ; gain = 517.660
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 9 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:24 ; elapsed = 00:00:35 . Memory (MB): peak = 1966.828 ; gain = 513.121
+Synthesis Optimization Complete : Time (s): cpu = 00:00:36 ; elapsed = 00:00:37 . Memory (MB): peak = 1966.828 ; gain = 517.660
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.027 . Memory (MB): peak = 1978.906 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1982.523 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete, checksum: 836bdb82
+INFO: [Common 17-83] Releasing license: Synthesis
+65 Infos, 34 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:42 ; elapsed = 00:00:44 . Memory (MB): peak = 1982.523 ; gain = 912.398
+INFO: [Common 17-1381] The checkpoint 'C:/Users/phand/Downloads/chuyenBCD32bit_/chuyenBCD32bit_.runs/synth_1/design1_wrapper.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file design1_wrapper_utilization_synth.rpt -pb design1_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Dec 30 15:12:13 2026...
